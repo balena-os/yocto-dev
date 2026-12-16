@@ -1,4 +1,17 @@
 - commits:
+    - subject: Update ubuntu:22.04 Docker digest to bac26e1
+      hash: c8dd2160c6b0fd1e10363845c0bdcc09fffa7881
+      body: |
+        Update ubuntu
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 0.1.189
+  title: ""
+  date: 2026-12-16T13:19:39.113Z
+- commits:
     - subject: Update balena-io/balena-cli to v25.3.3
       hash: aec3dab12f54aee8252984ef976aaf1608816c60
       body: |
